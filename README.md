@@ -26,11 +26,11 @@ The following components are used in this project:
 Here is the schematic/circuit diagram for wiring the components together, alongside a photo of the actual assembled hardware:
 
 ### Circuit Diagram
-<img width="947" height="828" alt="image" src="https://github.com/user-attachments/assets/d5939146-834a-4b9a-a0aa-cdb68f0f44a3" />
+<img width="747" height="628" alt="image" src="https://github.com/user-attachments/assets/d5939146-834a-4b9a-a0aa-cdb68f0f44a3" />
 
 
 ### Assembled Hardware
-<img width="495" height="661" alt="image" src="https://github.com/user-attachments/assets/80b68ab1-fd40-4a43-8dec-d43c33b8f2ab" />
+<img width="295" height="461" alt="image" src="https://github.com/user-attachments/assets/80b68ab1-fd40-4a43-8dec-d43c33b8f2ab" />
 
 
 ---
