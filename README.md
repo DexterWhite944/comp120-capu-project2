@@ -26,7 +26,7 @@ The following components are used in this project:
 Here is the schematic/circuit diagram for wiring the components together, alongside a photo of the actual assembled hardware:
 
 ### Circuit Diagram
-<img width="747" height="628" alt="image" src="https://github.com/user-attachments/assets/d5939146-834a-4b9a-a0aa-cdb68f0f44a3" />
+<img width="447" height="328" alt="image" src="https://github.com/user-attachments/assets/d5939146-834a-4b9a-a0aa-cdb68f0f44a3" />
 
 
 ### Assembled Hardware
